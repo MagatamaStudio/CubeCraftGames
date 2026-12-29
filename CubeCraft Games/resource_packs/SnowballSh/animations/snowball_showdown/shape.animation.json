@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.snowball_showdown.shape.hit":{"loop":true,"bones":{"float":{"scale":["1 + variable.punch * 0.22","1 + variable.punch * 0.22","1 + variable.punch * 0.22"]}}}}}

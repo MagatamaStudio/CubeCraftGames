@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.ice_crystal.float":{"loop":true,"bones":{"float":{"rotation":[0,"q.life_time * 40",0],"position":[0,"variable.lift + math.sin(q.life_time * 90) * 1.5",0]}}}}}

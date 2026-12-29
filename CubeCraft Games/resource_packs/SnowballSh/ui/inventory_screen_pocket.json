@@ -1,0 +1,1 @@
+{"namespace":"crafting_pocket","inventory_screen_pocket@crafting_pocket.inventory_screen_pocket_base":{"$screen_content":"crafting.snowball_inventory","$creative_content":"crafting_pocket.recipe_inventory_screen_content_pocket","$screen_bg_content":"common.base_screen_empty_panel","$screen_background_alpha":0,"$screen_animations":[],"$background_animations":[]}}

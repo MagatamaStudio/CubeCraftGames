@@ -1,0 +1,28 @@
+{
+	"format_version": "1.20.50",
+	"minecraft:item": {
+		"description": {
+			"category": "",
+			"identifier": "cubecraft:snowball_launcher_flurry",
+			"is_experimental": true
+		},
+		"components": {
+			"item_properties": {
+				"hand_equipped": 1,
+				"max_stack_size": 64,
+				"minecraft:icon": {
+					"textures": {
+						"default": "cubecraft:snowball_launcher_flurry"
+					}
+				}
+			},
+			"minecraft:icon": {
+				"texture": "cubecraft:snowball_launcher_flurry"
+			},
+			"minecraft:use_modifiers": {
+				"movement_modifier": 1,
+				"use_duration": 0.15
+			}
+		}
+	}
+}

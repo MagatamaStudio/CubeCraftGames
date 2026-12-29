@@ -1,0 +1,10 @@
+{
+	"materials": {
+		"version": "1.0.0",
+		"snowball_showdown_animated_blend:entity_alphablend": {
+			"+defines": [
+				"USE_UV_ANIM"
+			]
+		}
+	}
+}

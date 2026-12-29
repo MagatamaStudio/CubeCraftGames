@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.snowball_showdown.seeking_snowball.point":{"loop":true,"bones":{"aim":{"rotation":["-query.target_x_rotation","-query.target_y_rotation",0]}}}}}

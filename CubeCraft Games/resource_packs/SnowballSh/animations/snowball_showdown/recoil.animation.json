@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.snowball_launcher.no_swing":{"loop":true,"bones":{"root":{"rotation":[0,0,0]}}},"animation.snowball_launcher.no_swing_item":{"loop":true,"override_previous_animation":true,"bones":{"rightitem":{"position":[0,0,0],"rotation":[0,0,0]}}}}}

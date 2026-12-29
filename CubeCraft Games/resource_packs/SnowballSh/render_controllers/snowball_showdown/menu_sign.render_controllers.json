@@ -1,0 +1,1 @@
+{"format_version":"1.10.0","render_controllers":{"controller.render.snowball_showdown.menu_sign":{"arrays":{"textures":{"Array.team":["Texture.green","Texture.red","Texture.blue"]}},"geometry":"Geometry.default","materials":[{"*":"Material.default"}],"textures":["Array.team[query.variant]"],"ignore_lighting":true}}}

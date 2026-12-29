@@ -1,0 +1,27 @@
+{
+	"format_version": "1.20.50",
+	"minecraft:item": {
+		"description": {
+			"category": "",
+			"identifier": "cubecraft:snowball_outfit_blue_chest",
+			"is_experimental": true
+		},
+		"components": {
+			"item_properties": {
+				"max_stack_size": 1,
+				"minecraft:icon": {
+					"textures": {
+						"default": "cubecraft:snowball_outfit_blue_chest"
+					}
+				}
+			},
+			"minecraft:icon": {
+				"texture": "cubecraft:snowball_outfit_blue_chest"
+			},
+			"minecraft:wearable": {
+				"protection": 0,
+				"slot": "slot.armor.chest"
+			}
+		}
+	}
+}

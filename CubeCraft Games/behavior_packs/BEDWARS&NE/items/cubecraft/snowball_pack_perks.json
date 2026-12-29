@@ -1,0 +1,23 @@
+{
+	"format_version": "1.20.50",
+	"minecraft:item": {
+		"description": {
+			"category": "",
+			"identifier": "cubecraft:snowball_pack_perks",
+			"is_experimental": true
+		},
+		"components": {
+			"item_properties": {
+				"max_stack_size": 1,
+				"minecraft:icon": {
+					"textures": {
+						"default": "cubecraft:snowball_launcher"
+					}
+				}
+			},
+			"minecraft:icon": {
+				"texture": "cubecraft:snowball_launcher"
+			}
+		}
+	}
+}
